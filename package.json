@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-skill-tts-serve",
+  "version": "1.0.0",
+  "description": "Text-to-speech service for OpenClaw, supporting Azure and OpenAI API formats",
+  "license": "MIT",
+  "author": "",
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "openclaw",
+    "skill"
+  ],
+  "bin": {
+    "tts-serve": "./bin/tts-serve.mjs"
+  },
+  "openclaw": {
+    "minVersion": "0.1.0",
+    "primaryEnv": "TTS_API_KEY",
+    "requires": {
+      "env": ["TTS_BASE_URL", "TTS_API_KEY"]
+    }
+  }
+}
