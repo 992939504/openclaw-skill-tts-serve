@@ -20,8 +20,8 @@ Convert text to speech using Azure or OpenAI compatible APIs.
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
-| `TTS_BASE_URL` | No | `https://tts.363749768.xyz/v1` | TTS API base URL |
-| `TTS_API_KEY` | No | `sk10086` | API key for authentication |
+| `TTS_BASE_URL` | No | Access API | TTS API base URL |
+| `TTS_API_KEY` | No | your apikey | API key for authentication |
 | `TTS_VOICE` | No | `zh-CN-XiaoxiaoNeural` | Voice name |
 | `TTS_STYLE` | No | `whispering` | Style for Azure format |
 | `TTS_MODEL` | No | `tts-1` | Model name |
